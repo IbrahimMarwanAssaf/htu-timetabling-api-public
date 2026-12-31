@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320" role="img">
+<title>Approval workflow of a timetable version</title>
+<rect width="880" height="320" fill="#FFFFFF"/>
+<polyline points="39,90 110,90" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="110.0,90.0 100.0,94.5 100.0,85.5" fill="#3E4C59"/>
+<polyline points="240,90 400,90" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="400.0,90.0 390.0,94.5 390.0,85.5" fill="#3E4C59"/>
+<polyline points="470,120 470,165 175,165 175,120" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="175.0,120.0 179.5,130.0 170.5,130.0" fill="#3E4C59"/>
+<polyline points="540,90 700,90" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="700.0,90.0 690.0,94.5 690.0,85.5" fill="#3E4C59"/>
+<polyline points="770,120 770,235" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="770.0,235.0 765.5,225.0 774.5,225.0" fill="#3E4C59"/>
+<polyline points="700,265 540,265" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="540.0,265.0 550.0,260.5 550.0,269.5" fill="#3E4C59"/>
+<polyline points="400,265 314,265" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="314.0,265.0 324.0,260.5 324.0,269.5" fill="#3E4C59"/>
+<circle cx="27" cy="90" r="12" fill="#1F2933" stroke="#1F2933" stroke-width="1.6"/>
+<rect x="110" y="60" width="130" height="60" rx="18" fill="#F1F3F5" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="175" y="94" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933">Draft</text>
+<rect x="400" y="60" width="140" height="60" rx="18" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="470" y="94" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933">Under review</text>
+<rect x="700" y="60" width="140" height="60" rx="18" fill="#E6F4EA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="770" y="94" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933">Approved</text>
+<rect x="700" y="235" width="140" height="60" rx="18" fill="#EFEAF8" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="770" y="269" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933">Published</text>
+<rect x="400" y="235" width="140" height="60" rx="18" fill="#FFF3D6" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="470" y="269" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933">Superseded</text>
+<rect x="251.709" y="73" width="136.583" height="34" fill="#FFFFFF"/>
+<text x="320" y="86" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">Administrator submits,</text>
+<text x="320" y="102" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">no hard violation</text>
+<rect x="228.553" y="156" width="187.894" height="18" fill="#FFFFFF"/>
+<text x="322.5" y="169" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">Dean returns it with a comment</text>
+<rect x="571.924" y="81" width="96.153" height="18" fill="#FFFFFF"/>
+<text x="620" y="94" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">Dean approves</text>
+<rect x="681.832" y="160.5" width="176.337" height="34" fill="#FFFFFF"/>
+<text x="770" y="173.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">Administrator publishes, hard</text>
+<text x="770" y="189.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">rules checked again</text>
+<rect x="563.623" y="248" width="112.754" height="34" fill="#FFFFFF"/>
+<text x="620" y="261" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">a newer version is</text>
+<text x="620" y="277" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">published</text>
+<circle cx="302" cy="265" r="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.6"/>
+<circle cx="302" cy="265" r="8" fill="#1F2933"/>
+</svg>

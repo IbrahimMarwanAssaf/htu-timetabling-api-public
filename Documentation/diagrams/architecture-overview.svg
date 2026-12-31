@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="730" viewBox="0 0 880 730" role="img">
+<title>Components of the system</title>
+<rect width="880" height="730" fill="#FFFFFF"/>
+<rect x="15" y="10" width="850" height="105" rx="8" fill="#FFFFFF" stroke="#7B8794" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="25" y="29" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#52606D" font-weight="bold">User&#x27;s browser</text>
+<rect x="15" y="180" width="850" height="375" rx="8" fill="#FFFFFF" stroke="#7B8794" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="25" y="199" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#52606D" font-weight="bold">Server: one ASP.NET process</text>
+<polyline points="292,100 292,225" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="292.0,225.0 287.5,215.0 296.5,215.0" fill="#3E4C59"/>
+<polyline points="292,225 292,100" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="292.0,100.0 296.5,110.0 287.5,110.0" fill="#3E4C59"/>
+<polyline points="300,265 580,265" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="580.0,265.0 570.0,269.5 570.0,260.5" fill="#3E4C59"/>
+<polyline points="261,305 261,385 320,385" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="320.0,385.0 310.0,389.5 310.0,380.5" fill="#3E4C59"/>
+<polyline points="619,305 619,385 560,385" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="560.0,385.0 570.0,380.5 570.0,389.5" fill="#3E4C59"/>
+<polyline points="560,385 619,385 619,305" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="619.0,305.0 623.5,315.0 614.5,315.0" fill="#3E4C59"/>
+<polyline points="92,305 92,465" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="92.0,465.0 87.5,455.0 96.5,455.0" fill="#3E4C59"/>
+<polyline points="92,465 92,305" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="92.0,305.0 96.5,315.0 87.5,315.0" fill="#3E4C59"/>
+<polyline points="788,305 788,465" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="788.0,465.0 783.5,455.0 792.5,455.0" fill="#3E4C59"/>
+<polyline points="788,465 788,305" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="788.0,305.0 792.5,315.0 783.5,315.0" fill="#3E4C59"/>
+<polyline points="440,535 440,622" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="440.0,622.0 435.5,612.0 444.5,612.0" fill="#3E4C59"/>
+<polyline points="440,622 440,535" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="440.0,535.0 444.5,545.0 435.5,545.0" fill="#3E4C59"/>
+<polyline points="155,630 155,535" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="155.0,535.0 159.5,545.0 150.5,545.0" fill="#3E4C59"/>
+<polyline points="725,535 725,630" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="725.0,630.0 720.5,620.0 729.5,620.0" fill="#3E4C59"/>
+<rect x="240" y="38" width="400" height="62" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="440" y="64.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">React app (TypeScript, Vite)</text>
+<text x="440" y="81.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">pages, timetable grid, typed API client</text>
+<rect x="40" y="225" width="260" height="80" rx="4" fill="#E6F4EA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="170" y="252" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Controllers</text>
+<text x="170" y="269" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">JSON endpoints under /api, login, role</text>
+<text x="170" y="286" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">checks, error answers</text>
+<rect x="580" y="225" width="260" height="80" rx="4" fill="#E6F4EA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="710" y="252" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Run queue and worker</text>
+<text x="710" y="269" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">one optimisation at a time, in the</text>
+<text x="710" y="286" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">background</text>
+<rect x="320" y="345" width="240" height="80" rx="4" fill="#FFF3D6" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="440" y="372" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Solver library</text>
+<text x="440" y="389" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">CP-SAT, genetic algorithm, shared</text>
+<text x="440" y="406" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">evaluator</text>
+<rect x="40" y="465" width="800" height="70" rx="4" fill="#E6F4EA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="440" y="495.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Infrastructure</text>
+<text x="440" y="512.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">EF Core data access, Excel import, Excel export, problem snapshot for the solvers</text>
+<rect x="40" y="630" width="230" height="80" rx="4" fill="#F1F3F5" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="155" y="657" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">SourceData files</text>
+<text x="155" y="674" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">university workbooks, form answers,</text>
+<text x="155" y="691" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">portal extract</text>
+<path d="M325,631 A115,9 0 0 1 555,631 V705 A115,9 0 0 1 325,705 Z" fill="#EFEAF8" stroke="#3E4C59" stroke-width="1.2"/>
+<path d="M325,631 A115,9 0 0 0 555,631" fill="none" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="440" y="668.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">PostgreSQL 18</text>
+<text x="440" y="685.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">all data of the system</text>
+<rect x="610" y="630" width="230" height="80" rx="4" fill="#F1F3F5" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="725" y="665.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Timetable .xlsx</text>
+<text x="725" y="682.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">downloaded in the browser</text>
+<rect x="235.63" y="145.5" width="112.741" height="34" fill="#FFFFFF"/>
+<text x="292" y="158.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">JSON over HTTP,</text>
+<text x="292" y="174.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">login cookie</text>
+<rect x="378.56" y="256" width="122.881" height="18" fill="#FFFFFF"/>
+<text x="440" y="269" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">start or cancel a run</text>
+<rect x="230.63" y="328" width="60.741" height="34" fill="#FFFFFF"/>
+<text x="261" y="341" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">check a</text>
+<text x="261" y="357" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">timetable</text>
+<rect x="577.788" y="328" width="82.425" height="34" fill="#FFFFFF"/>
+<text x="619" y="341" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">snapshot in,</text>
+<text x="619" y="357" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">timetable out</text>
+<rect x="62.3445" y="368" width="59.311" height="34" fill="#FFFFFF"/>
+<text x="92" y="381" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">read and</text>
+<text x="92" y="397" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">save</text>
+<rect x="749.323" y="368" width="77.355" height="34" fill="#FFFFFF"/>
+<text x="788" y="381" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">progress,</text>
+<text x="788" y="397" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">new version</text>
+<rect x="384.163" y="581.5" width="111.675" height="18" fill="#FFFFFF"/>
+<text x="440" y="594.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">EF Core + Npgsql</text>
+<rect x="100.794" y="577.5" width="108.412" height="34" fill="#FFFFFF"/>
+<text x="155" y="590.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">import command,</text>
+<text x="155" y="606.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">read only</text>
+<rect x="702.937" y="585.5" width="44.127" height="18" fill="#FFFFFF"/>
+<text x="725" y="598.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">export</text>
+</svg>

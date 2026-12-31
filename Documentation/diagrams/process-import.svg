@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="985" viewBox="0 0 860 985" role="img">
+<title>Import of the university files</title>
+<rect width="860" height="985" fill="#FFFFFF"/>
+<polyline points="295,34 295,60" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="295.0,60.0 290.5,50.0 299.5,50.0" fill="#3E4C59"/>
+<polyline points="295,122 295,150" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="295.0,150.0 290.5,140.0 299.5,140.0" fill="#3E4C59"/>
+<polyline points="295,212 295,242" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="295.0,242.0 290.5,232.0 299.5,232.0" fill="#3E4C59"/>
+<polyline points="295,346 295,382" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="295.0,382.0 290.5,372.0 299.5,372.0" fill="#3E4C59"/>
+<polyline points="445,294 570,294" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="570.0,294.0 560.0,298.5 560.0,289.5" fill="#3E4C59"/>
+<polyline points="705,330 705,459 440,459 440,474" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="440.0,474.0 435.5,464.0 444.5,464.0" fill="#3E4C59"/>
+<polyline points="255,444 255,474" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="255.0,474.0 250.5,464.0 259.5,464.0" fill="#3E4C59"/>
+<polyline points="295,536 295,566" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="295.0,566.0 290.5,556.0 299.5,556.0" fill="#3E4C59"/>
+<polyline points="295,628 295,658" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="295.0,658.0 290.5,648.0 299.5,648.0" fill="#3E4C59"/>
+<polyline points="295,720 295,750" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="295.0,750.0 290.5,740.0 299.5,740.0" fill="#3E4C59"/>
+<polyline points="295,812 295,842" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="295.0,842.0 290.5,832.0 299.5,832.0" fill="#3E4C59"/>
+<polyline points="295,904 295,940" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="295.0,940.0 290.5,930.0 299.5,930.0" fill="#3E4C59"/>
+<polyline points="495,520.5 610,520.5" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="610.0,520.5 600.0,525.0 600.0,516.0" fill="#3E4C59"/>
+<polyline points="495,597 610,597" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="610.0,597.0 600.0,601.5 600.0,592.5" fill="#3E4C59"/>
+<polyline points="495,413 800,413 800,505" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="800.0,505.0 795.5,495.0 804.5,495.0" fill="#3E4C59"/>
+<polyline points="725,635 725,873 495,873" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="495.0,873.0 505.0,868.5 505.0,877.5" fill="#3E4C59"/>
+<circle cx="295" cy="22" r="12" fill="#1F2933" stroke="#1F2933" stroke-width="1.6"/>
+<rect x="95" y="60" width="400" height="62" rx="4" fill="#F1F3F5" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="295" y="86.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Command: import, with the SourceData folder</text>
+<text x="295" y="103.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">updates the database structure first (migrations)</text>
+<rect x="95" y="150" width="400" height="62" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="295" y="176.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">1 Reference data</text>
+<text x="295" y="193.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">course groups, codes, fixed halls, study plans, clash groups</text>
+<polygon points="295,242 445,294 295,346 145,294" fill="#FFF3D6" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="295" y="298" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933">Planned term already saved?</text>
+<rect x="95" y="382" width="400" height="62" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="295" y="408.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">2 Workbook of the planned term</text>
+<text x="295" y="425.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">instructors and ranks, offering, sections, manual draft as a version</text>
+<rect x="95" y="474" width="400" height="62" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="295" y="500.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">3 Instructor form</text>
+<text x="295" y="517.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">preferred slots, Saturday, ticked courses</text>
+<rect x="95" y="566" width="400" height="62" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="295" y="592.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">4 Workbooks of two past terms</text>
+<text x="295" y="609.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">who taught what; no new instructors are created</text>
+<rect x="95" y="658" width="400" height="62" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="295" y="684.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">5 Eligibility</text>
+<text x="295" y="701.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">taught before, and courses allowed by the administrator</text>
+<rect x="95" y="750" width="400" height="62" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="295" y="776.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">6 Summer availability</text>
+<text x="295" y="793.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">set from the last Summer term where it is still unknown</text>
+<rect x="95" y="842" width="400" height="62" rx="4" fill="#F1F3F5" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="295" y="868.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Report on the console</text>
+<text x="295" y="885.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">counts and the list of issues</text>
+<circle cx="295" cy="952" r="12" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.6"/>
+<circle cx="295" cy="952" r="8" fill="#1F2933"/>
+<rect x="570" y="258" width="270" height="72" rx="4" fill="#E6F4EA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="705" y="281" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Keep the saved term</text>
+<text x="705" y="298" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">its offering and versions are not changed</text>
+<text x="705" y="315" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">(D-52)</text>
+<rect x="610" y="505" width="230" height="130" rx="4" fill="#FBE7E4" stroke="#3E4C59" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="725" y="548.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Issue list</text>
+<text x="725" y="565.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">unknown label, name or cell: written</text>
+<text x="725" y="582.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">down with sheet and cell, never</text>
+<text x="725" y="599.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">guessed</text>
+<rect x="283.772" y="355" width="22.456" height="18" fill="#FFFFFF"/>
+<text x="295" y="368" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">no</text>
+<rect x="493.386" y="285" width="28.228" height="18" fill="#FFFFFF"/>
+<text x="507.5" y="298" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">yes</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="560" viewBox="0 0 880 560" role="img">
+<title>Backend projects and their references</title>
+<rect width="880" height="560" fill="#FFFFFF"/>
+<rect x="180" y="10" width="420" height="540" rx="8" fill="#FFFFFF" stroke="#7B8794" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="190" y="29" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#52606D" font-weight="bold">Application</text>
+<rect x="650" y="10" width="215" height="540" rx="8" fill="#FFFFFF" stroke="#7B8794" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="660" y="29" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#52606D" font-weight="bold">Tests</text>
+<polyline points="390,136 390,172" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="390.0,172.0 385.5,162.0 394.5,162.0" fill="#3E4C59"/>
+<polyline points="390,268 390,304" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="390.0,304.0 385.5,294.0 394.5,294.0" fill="#3E4C59"/>
+<polyline points="390,400 390,436" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="390.0,436.0 385.5,426.0 394.5,426.0" fill="#3E4C59"/>
+<polyline points="200,88 130,88 130,334 200,334" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="200.0,334.0 190.0,338.5 190.0,329.5" fill="#3E4C59"/>
+<polyline points="200,62 60,62 60,506 200,506" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="200.0,506.0 190.0,510.5 190.0,501.5" fill="#3E4C59"/>
+<polyline points="200,220 95,220 95,480 200,480" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="200.0,480.0 190.0,484.5 190.0,475.5" fill="#3E4C59"/>
+<polyline points="665,120.4 580,120.4" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="580.0,120.4 590.0,115.9 590.0,124.9" fill="#3E4C59"/>
+<polyline points="665,187.6 580,187.6" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="580.0,187.6 590.0,183.1 590.0,192.1" fill="#3E4C59"/>
+<polyline points="665,352 580,352" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="580.0,352.0 590.0,347.5 590.0,356.5" fill="#3E4C59"/>
+<polyline points="665,385.6 630,385.6 630,455.2 580,455.2" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="580.0,455.2 590.0,450.7 590.0,459.7" fill="#3E4C59"/>
+<polyline points="665,499.2 580,499.2" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="580.0,499.2 590.0,494.7 590.0,503.7" fill="#3E4C59"/>
+<rect x="200" y="40" width="380" height="96" rx="4" fill="#E6F4EA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="390" y="75" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Timetabling.Api</text>
+<text x="390" y="92" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">controllers, login and roles, run queue and worker,</text>
+<text x="390" y="109" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">command-line modes</text>
+<rect x="200" y="172" width="380" height="96" rx="4" fill="#E6F4EA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="390" y="207" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Timetabling.Infrastructure</text>
+<text x="390" y="224" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">EF Core context and migrations, import, export, accounts,</text>
+<text x="390" y="241" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">ProblemInstanceBuilder</text>
+<rect x="200" y="304" width="380" height="96" rx="4" fill="#FFF3D6" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="390" y="339" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Timetabling.Solver</text>
+<text x="390" y="356" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">problem snapshot, domains, shared evaluator, CP-SAT, GA,</text>
+<text x="390" y="373" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">benchmark runner</text>
+<rect x="200" y="436" width="380" height="96" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="390" y="479.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Timetabling.Domain</text>
+<text x="390" y="496.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">entities, enums, clash-group selection; no references</text>
+<rect x="665" y="106" width="185" height="96" rx="4" fill="#F1F3F5" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="757.5" y="141.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933" font-weight="bold">Timetabling.Api.Tests</text>
+<text x="757.5" y="157.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1F2933">endpoints, import, export,</text>
+<text x="757.5" y="173.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1F2933">database</text>
+<rect x="665" y="304" width="185" height="96" rx="4" fill="#F1F3F5" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="757.5" y="347.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933" font-weight="bold">Timetabling.Solver.Tests</text>
+<text x="757.5" y="363.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1F2933">rules and solvers</text>
+<rect x="665" y="446" width="185" height="76" rx="4" fill="#F1F3F5" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="757.5" y="479.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933" font-weight="bold">Timetabling.Domain.Tests</text>
+<text x="757.5" y="495.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#1F2933">clash groups</text>
+</svg>

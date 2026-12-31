@@ -1,0 +1,513 @@
+@Host = http://localhost:5281
+# Local login (FR-001, D-32). Sign in first: the session cookie is kept between requests.
+# Every POST/PUT/DELETE after login needs the X-XSRF-TOKEN header: copy the "token" from GET /api/auth/antiforgery
+# into @Xsrf below (the frontend reads the XSRF-TOKEN cookie instead). Type your own password; never commit it.
+@Xsrf = paste-token-here
+
+POST {{Host}}/api/auth/login
+Content-Type: application/json
+
+{ "userName": "admin", "password": "type-your-password" }
+
+###
+GET {{Host}}/api/auth/me
+
+###
+GET {{Host}}/api/auth/antiforgery
+
+###
+POST {{Host}}/api/auth/logout
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+# Accounts (Admin only)
+GET {{Host}}/api/accounts
+
+###
+POST {{Host}}/api/accounts
+Content-Type: application/json
+X-XSRF-TOKEN: {{Xsrf}}
+
+{ "userName": "dean", "password": "type-a-password", "role": "Dean" }
+
+###
+POST {{Host}}/api/accounts
+Content-Type: application/json
+X-XSRF-TOKEN: {{Xsrf}}
+
+{ "userName": "instructor1", "password": "type-a-password", "role": "Instructor", "instructorId": 1 }
+
+###
+# Replace with an account id from the list
+POST {{Host}}/api/accounts/ACCOUNT-ID/reset-password
+Content-Type: application/json
+X-XSRF-TOKEN: {{Xsrf}}
+
+{ "newPassword": "type-a-password" }
+
+###
+POST {{Host}}/api/accounts/ACCOUNT-ID/deactivate
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+POST {{Host}}/api/accounts/ACCOUNT-ID/activate
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+GET {{Host}}/api/terms
+
+###
+GET {{Host}}/api/time-grid
+
+###
+GET {{Host}}/api/halls
+
+###
+GET {{Host}}/api/course-groups
+
+###
+GET {{Host}}/api/clash-groups?termId=1
+
+###
+GET {{Host}}/api/instructors?termId=1
+
+###
+GET {{Host}}/api/offerings/1
+
+###
+GET {{Host}}/api/templates
+
+###
+GET {{Host}}/api/versions?termId=1
+
+###
+# Replace with a version id from the call above
+GET {{Host}}/api/versions/00000000-0000-0000-0000-000000000000/evaluation
+
+###
+# Acceptance measures A1–A6 of a version (FR-039, RPT-011)
+GET {{Host}}/api/versions/00000000-0000-0000-0000-000000000000/acceptance
+
+###
+# Start a background optimisation run (FR-060). Engine: CpSat | Genetic; timeLimitSeconds 1–600 (NFR-002).
+# baseVersionId: re-optimise from that version (FR-034): its locks stay fixed (HC-014); null = the imported version.
+POST {{Host}}/api/runs
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{
+  "termId": 1,
+  "engine": "CpSat",
+  "templateId": null,
+  "baseVersionId": null,
+  "timeLimitSeconds": 600,
+  "workers": 8,
+  "seed": 1
+}
+
+###
+GET {{Host}}/api/runs?termId=1
+
+###
+# Poll every ~2 s: status, objective, bound, elapsed, ETA, solutions found, resultVersionId
+GET {{Host}}/api/runs/00000000-0000-0000-0000-000000000000
+
+###
+POST {{Host}}/api/runs/00000000-0000-0000-0000-000000000000/cancel
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+# Excel export of a version (FR-047): Main, Sections, Instructors, Programs, Evaluation
+GET {{Host}}/api/versions/00000000-0000-0000-0000-000000000000/export.xlsx
+
+###
+# PDF export of a version (FR-047, D-83): hall, instructor and program views
+GET {{Host}}/api/versions/00000000-0000-0000-0000-000000000000/export.pdf
+
+###
+# Reduced download of the published timetable, every role (D-57, D-83); also export.pdf; ?mine=true for an instructor
+GET {{Host}}/api/terms/1/published-timetable/export.xlsx
+
+###
+# Copy as Manual draft (D-50): new Draft, origin Manual, locks copied, copiedFromVersionId = source. Body optional.
+POST {{Host}}/api/versions/00000000-0000-0000-0000-000000000000/copy
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{
+  "name": null
+}
+
+###
+# Manual move with re-validation (FR-036). Draft versions only, never the imported draft: otherwise 409 (D-50): the section's full new state; hallId null = no hall (online only),
+# instructorId null = unassigned. Returns the evaluator's verdict; 422 + ruleId for values outside the domain.
+PUT {{Host}}/api/versions/00000000-0000-0000-0000-000000000000/assignments/1
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{
+  "dayPatternId": 1,
+  "startSlot": 2,
+  "hallId": 1,
+  "instructorId": null,
+  "lockTime": false,
+  "lockHall": false,
+  "lockInstructor": false
+}
+
+###
+# What if: the same change scored, nothing saved (drag-and-drop preview)
+POST {{Host}}/api/versions/00000000-0000-0000-0000-000000000000/assignments/1/validate
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{
+  "dayPatternId": 1,
+  "startSlot": 2,
+  "hallId": 1,
+  "instructorId": null,
+  "lockTime": false,
+  "lockHall": false,
+  "lockInstructor": false
+}
+
+###
+# Lock or unlock time, hall and instructor (FR-035, HC-014)
+PUT {{Host}}/api/versions/00000000-0000-0000-0000-000000000000/assignments/1/locks
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{
+  "lockTime": true,
+  "lockHall": false,
+  "lockInstructor": true
+}
+
+###
+# ---- Management (FE-05…FE-08). Errors: 400 malformed, 409 conflict, 422 rule (ruleId) — all ProblemDetails.
+
+###
+# FE-05 Add an instructor (FR-051). Rank: one of the 7 ranks of §12.4 (D-21, D-45).
+POST {{Host}}/api/instructors
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "name": "Sample data: New Lecturer", "rank": "Lecturer", "availableInSummer": true }
+
+###
+PUT {{Host}}/api/instructors/1
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "name": "Sample data: New Lecturer", "rank": "AssistantProfessor", "availableInSummer": false, "isActive": true }
+
+###
+POST {{Host}}/api/instructors/1/deactivate
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+# Per-person overrides (FR-055); null = rank default. minSections may only lower the minimum (≤ 2, D-22).
+PUT {{Host}}/api/instructors/1/overrides
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "maxSections": 4, "maxSubjects": null, "minSections": 1 }
+
+###
+POST {{Host}}/api/instructors/1/aliases
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "alias": "Sample alias" }
+
+###
+DELETE {{Host}}/api/instructors/1/aliases/Sample%20alias
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+# Eligibility by source (D-23); only AllowedByAdmin entries are editable
+GET {{Host}}/api/instructors/1/eligibility?termId=1
+
+###
+POST {{Host}}/api/instructors/1/eligibility
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "termId": 1, "courseGroupId": 1 }
+
+###
+DELETE {{Host}}/api/instructors/1/eligibility?termId=1&courseGroupId=1
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+# FE-06 Course group (FR-052, FR-053): section limit follows Pearson (D-20); meetingSlots 1 or 2 (D-39)
+PUT {{Host}}/api/course-groups/1
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{
+  "title": "<title>",
+  "pearson": "None",
+  "needsComputers": true,
+  "isOnline": false,
+  "meetingSlots": 1,
+  "codes": ["<the group's codes>"],
+  "fixedHallIds": [9, 10]
+}
+
+###
+# Add a course = a group of codes (FR-011, FR-052, D-83): clashGroupCount 0 means its clashes are not checked yet (HC-024)
+POST {{Host}}/api/course-groups
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "label": "Sample", "title": "Sample course", "pearson": "None", "needsComputers": false, "isOnline": false, "meetingSlots": 1, "isTimetabled": true, "codes": ["Sample-1"] }
+
+###
+# FE-06 Hall (§13.0, D-18)
+PUT {{Host}}/api/halls/12
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "capacity": 30, "hasComputers": false, "equipment": null, "building": null, "isActive": true }
+
+###
+# Add a hall (FR-014, D-83): 409 when the code is a hall code or an alias already
+POST {{Host}}/api/halls
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "code": "Sample-1", "capacity": 30, "hasComputers": false, "equipment": null, "building": "Sample building" }
+
+###
+POST {{Host}}/api/halls/12/aliases
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "alias": "Sample N1" }
+
+###
+DELETE {{Host}}/api/halls/12/aliases/Sample%20N1
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+# FE-07 Offering (FR-050, D-11): add a course group with sections 1…n
+POST {{Host}}/api/offerings/1
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "courseGroupId": 1, "sectionCount": 2 }
+
+###
+# Set the number of sections; removing takes the highest numbers; 409 if a version uses them
+PUT {{Host}}/api/offerings/1/1/section-count
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "count": 3 }
+
+###
+DELETE {{Host}}/api/offerings/1/1
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+# Planning size (null = section limit) and extra seats 0, 1 or 2 (D-20, HC-011)
+PUT {{Host}}/api/sections/1
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "planningSize": 25, "capacityOverride": 1 }
+
+###
+# Deactivate a section (D-52, D-83); undo with /reactivate
+POST {{Host}}/api/sections/1/deactivate
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+# FE-08 Templates (FR-054, D-28)
+POST {{Host}}/api/templates/1/copy
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "name": "Sample template" }
+
+###
+PUT {{Host}}/api/templates/2/name
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "name": "Sample template (renamed)" }
+
+###
+POST {{Host}}/api/templates/2/default
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+# Soft weights and enabled flags (D-26); hard rules cannot be disabled; SC-021 stays off (D-47)
+PUT {{Host}}/api/templates/2/rules
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "rules": [ { "ruleId": "SC-002", "enabled": true, "weight": 200 }, { "ruleId": "SC-009", "enabled": false } ] }
+
+###
+DELETE {{Host}}/api/templates/2
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+###
+# Approval workflow (D-51, FR-044, FR-059). Admin: submit, publish. Dean: return (comment required), approve.
+@VersionId = 00000000-0000-0000-0000-000000000000
+
+POST {{Host}}/api/versions/{{VersionId}}/submit
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+POST {{Host}}/api/versions/{{VersionId}}/return
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "comment": "Sample comment" }
+
+###
+POST {{Host}}/api/versions/{{VersionId}}/approve
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+POST {{Host}}/api/versions/{{VersionId}}/publish
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+GET {{Host}}/api/versions/{{VersionId}}/history
+
+###
+# Names only, for every role (D-51)
+GET {{Host}}/api/instructor-names
+
+###
+# A1-A6 of the imported manual draft, Admin and Dean (D-60)
+GET {{Host}}/api/terms/1/baseline
+
+###
+# Student groups of the term's published timetable, every role (D-62)
+GET {{Host}}/api/terms/1/published-groups
+
+###
+# AI assistant, Admin and Dean (FR-045, D-70). 'Test' in Development: nothing is sent to an outside service.
+GET {{Host}}/api/assistant
+
+###
+POST {{Host}}/api/assistant/messages
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "versionId": "{{VersionId}}", "question": "Why?", "history": [ { "question": "Is it ready?", "answer": "No." } ] }
+
+###
+# Settings, D-83. 409 with affectedVersions: send it again with confirm true.
+GET {{Host}}/api/settings/limits
+
+###
+PUT {{Host}}/api/settings/time-slots
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "confirm": false, "slots": [
+  { "index": 1, "start": "08:30", "end": "10:00", "isOverflow": false }, { "index": 2, "start": "10:00", "end": "11:30", "isOverflow": false },
+  { "index": 3, "start": "11:30", "end": "13:00", "isOverflow": false }, { "index": 4, "start": "13:00", "end": "14:30", "isOverflow": false },
+  { "index": 5, "start": "14:30", "end": "16:00", "isOverflow": false }, { "index": 6, "start": "16:00", "end": "17:30", "isOverflow": true } ] }
+
+###
+POST {{Host}}/api/settings/day-patterns
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "code": "MON/WED F", "days": "Mon, Wed", "forFallSpring": true, "forSummer": false }
+
+###
+GET {{Host}}/api/settings/plans?plan=Plan2022&program=CS
+
+###
+POST {{Host}}/api/settings/plans
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "plan": "Plan2022", "program": "CS", "yearLevel": 4, "semester": "Y4-S2", "isElective": true, "courseGroupId": 1, "confirm": false }
+
+###
+PUT {{Host}}/api/settings/programs/CS
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "name": "Computer Science" }
+
+###
+POST {{Host}}/api/clash-groups
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "name": "Sample group", "program": "CS", "plan": "Plan2022", "yearLevel": 4, "courseGroupIds": [1, 2], "confirm": false }
+
+###
+DELETE {{Host}}/api/clash-groups/1?confirm=true
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+# Data-quality check of a term, Admin and Dean (FR-023, RPT-012, D-83)
+GET {{Host}}/api/terms/1/data-quality
+
+###
+# Excel upload, Admin (FR-061, D-83): the preview saves nothing; kind is Timetable or FormResponses
+POST {{Host}}/api/imports/preview
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: multipart/form-data; boundary=part
+
+--part
+Content-Disposition: form-data; name="kind"
+
+Timetable
+--part
+Content-Disposition: form-data; name="termId"
+
+1
+--part
+Content-Disposition: form-data; name="file"; filename="timetable.xlsx"
+Content-Type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+
+< ./timetable.xlsx
+--part--
+
+###
+# Import the previewed file; previewId comes from the preview
+POST {{Host}}/api/imports/00000000-0000-0000-0000-000000000000/confirm
+X-XSRF-TOKEN: {{Xsrf}}
+
+###
+# Instructor form (FR-048, D-83). Deadline: Admin; null closes the form. confirm: needed when the term has stored versions.
+PUT {{Host}}/api/terms/1/preference-form
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "deadline": "2026-12-26T16:00:00+03:00", "confirm": true }
+
+###
+# The signed-in instructor's own form
+GET {{Host}}/api/my/preference-forms/1
+
+###
+PUT {{Host}}/api/my/preference-forms/1
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "courseGroupIds": [1], "preferredSlots": [2, 3], "okWithSaturday": false, "priority": "Time", "unavailableTimes": [ { "day": "Mon", "slot": 1 } ] }
+
+###
+# Who answered, and the unavailable times that wait for a decision (Admin)
+GET {{Host}}/api/terms/1/preference-answers
+
+###
+POST {{Host}}/api/terms/1/preference-answers/1/unavailable-times/decision
+X-XSRF-TOKEN: {{Xsrf}}
+Content-Type: application/json
+
+{ "approve": [ { "day": "Mon", "slot": 1 } ], "reject": [] }

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="500" viewBox="0 0 860 500" role="img">
+<title>Parts of the React app</title>
+<rect width="860" height="500" fill="#FFFFFF"/>
+<rect x="15" y="10" width="830" height="375" rx="8" fill="#FFFFFF" stroke="#7B8794" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="25" y="29" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#52606D" font-weight="bold">React app</text>
+<polyline points="400,86 480,86" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="480.0,86.0 470.0,90.5 470.0,81.5" fill="#3E4C59"/>
+<polyline points="220,127 220,180" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="220.0,180.0 215.5,170.0 224.5,170.0" fill="#3E4C59"/>
+<polyline points="400,221 480,221" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="480.0,221.0 470.0,225.5 470.0,216.5" fill="#3E4C59"/>
+<polyline points="220,262 220,305" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="220.0,305.0 215.5,295.0 224.5,295.0" fill="#3E4C59"/>
+<polyline points="220,367 220,425" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="220.0,425.0 215.5,415.0 224.5,415.0" fill="#3E4C59"/>
+<polyline points="220,425 220,367" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="220.0,367.0 224.5,377.0 215.5,377.0" fill="#3E4C59"/>
+<rect x="40" y="45" width="360" height="82" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="220" y="73" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">components/</text>
+<text x="220" y="90" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">pages, forms, timetable grid; shows only the pages of the</text>
+<text x="220" y="107" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">user&#x27;s role</text>
+<rect x="480" y="45" width="340" height="82" rx="4" fill="#FFF3D6" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="650" y="73" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">domain/</text>
+<text x="650" y="90" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">pure TypeScript logic without React: filters, reports,</text>
+<text x="650" y="107" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">texts, API types</text>
+<rect x="40" y="180" width="360" height="82" rx="4" fill="#E6F4EA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="220" y="208" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">services/</text>
+<text x="220" y="225" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">htuService, manage/*, auth, workflow: one function per task</text>
+<text x="220" y="242" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">of a page</text>
+<rect x="480" y="190" width="340" height="62" rx="4" fill="#F1F3F5" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="650" y="216.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">services/sample + fixtures</text>
+<text x="650" y="233.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">Sample data for work without a server</text>
+<rect x="40" y="305" width="360" height="62" rx="4" fill="#E6F4EA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="220" y="331.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">services/api</text>
+<text x="220" y="348.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">fetch client: cookie, XSRF header, errors</text>
+<rect x="40" y="425" width="360" height="60" rx="4" fill="#F1F3F5" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="220" y="450.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Timetabling API</text>
+<text x="220" y="467.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">/api on the same origin or through the Vite proxy</text>
+<rect x="422.272" y="77" width="35.456" height="18" fill="#FFFFFF"/>
+<text x="440" y="90" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">uses</text>
+<rect x="203" y="144.5" width="34" height="18" fill="#FFFFFF"/>
+<text x="220" y="157.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">calls</text>
+<rect x="415.051" y="204" width="49.899" height="34" fill="#FFFFFF"/>
+<text x="440" y="217" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">sample</text>
+<text x="440" y="233" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">mode</text>
+<rect x="187.459" y="274.5" width="65.083" height="18" fill="#FFFFFF"/>
+<text x="220" y="287.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">API mode</text>
+<rect x="198.665" y="395" width="42.671" height="18" fill="#FFFFFF"/>
+<text x="220" y="408" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">JSON</text>
+</svg>

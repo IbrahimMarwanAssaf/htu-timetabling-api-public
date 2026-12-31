@@ -1,0 +1,6 @@
+# Files that run on the Linux VM keep LF line endings (D-75). Patterns are relative to deploy/.
+*.sh text eol=lf
+Caddyfile text eol=lf
+*.Dockerfile text eol=lf
+docker-compose.yml text eol=lf
+.env.example text eol=lf

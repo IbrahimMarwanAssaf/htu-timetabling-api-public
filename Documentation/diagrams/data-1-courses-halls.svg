@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="495" viewBox="0 0 850 495" role="img">
+<title>Courses, plans, clash groups and halls</title>
+<rect width="850" height="495" fill="#FFFFFF"/>
+<polyline points="235,58 313,58" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polyline points="727.5,360 727.5,290" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polyline points="235,197.5 313,197.5" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polyline points="313,394 235,394" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polyline points="425.5,360 425.5,245" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polyline points="615,49 538,49" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polyline points="727.5,83 727.5,150" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<rect x="10" y="15" width="225" height="86" rx="3" fill="#FFFFFF" stroke="#3E4C59" stroke-width="1.2"/>
+<rect x="10" y="15" width="225" height="26" rx="3" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="122.5" y="33" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">course_codes</text>
+<text x="16" y="56" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="37" y="56" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">id</text>
+<text x="229" y="56" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="16" y="74" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="37" y="74" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">code</text>
+<text x="229" y="74" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text</text>
+<text x="16" y="92" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">FK</text>
+<text x="37" y="92" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">course_group_id</text>
+<text x="229" y="92" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<rect x="10" y="150" width="225" height="158" rx="3" fill="#FFFFFF" stroke="#3E4C59" stroke-width="1.2"/>
+<rect x="10" y="150" width="225" height="26" rx="3" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="122.5" y="168" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">plan_courses</text>
+<text x="16" y="191" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="37" y="191" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">id</text>
+<text x="229" y="191" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="16" y="209" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">FK</text>
+<text x="37" y="209" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">course_group_id</text>
+<text x="229" y="209" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="16" y="227" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="37" y="227" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">is_elective</text>
+<text x="229" y="227" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">bool</text>
+<text x="16" y="245" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="37" y="245" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">plan</text>
+<text x="229" y="245" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="16" y="263" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="37" y="263" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">program</text>
+<text x="229" y="263" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="16" y="281" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="37" y="281" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">semester</text>
+<text x="229" y="281" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text</text>
+<text x="16" y="299" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="37" y="299" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">year_level</text>
+<text x="229" y="299" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<rect x="10" y="360" width="225" height="122" rx="3" fill="#FFFFFF" stroke="#3E4C59" stroke-width="1.2"/>
+<rect x="10" y="360" width="225" height="26" rx="3" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="122.5" y="378" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">clash_groups</text>
+<text x="16" y="401" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="37" y="401" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">id</text>
+<text x="229" y="401" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="16" y="419" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="37" y="419" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">name</text>
+<text x="229" y="419" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text</text>
+<text x="16" y="437" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="37" y="437" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">plan</text>
+<text x="229" y="437" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="16" y="455" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="37" y="455" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">program</text>
+<text x="229" y="455" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="16" y="473" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="37" y="473" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">year_level</text>
+<text x="229" y="473" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<rect x="313" y="15" width="225" height="230" rx="3" fill="#FFFFFF" stroke="#3E4C59" stroke-width="1.2"/>
+<rect x="313" y="15" width="225" height="26" rx="3" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="425.5" y="33" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">course_groups</text>
+<text x="319" y="56" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="340" y="56" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">id</text>
+<text x="532" y="56" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="319" y="74" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="340" y="74" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">is_bootcamp</text>
+<text x="532" y="74" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">bool</text>
+<text x="319" y="92" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="340" y="92" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">is_online</text>
+<text x="532" y="92" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">bool</text>
+<text x="319" y="110" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="340" y="110" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">is_placeholder</text>
+<text x="532" y="110" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">bool</text>
+<text x="319" y="128" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="340" y="128" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">is_timetabled</text>
+<text x="532" y="128" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">bool</text>
+<text x="319" y="146" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="340" y="146" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">label</text>
+<text x="532" y="146" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text</text>
+<text x="319" y="164" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="340" y="164" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">meeting_slots</text>
+<text x="532" y="164" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="319" y="182" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="340" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">needs_computers</text>
+<text x="532" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">bool</text>
+<text x="319" y="200" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="340" y="200" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">pearson</text>
+<text x="532" y="200" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="319" y="218" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="340" y="218" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">section_limit</text>
+<text x="532" y="218" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="319" y="236" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="340" y="236" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">title</text>
+<text x="532" y="236" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text</text>
+<rect x="313" y="360" width="225" height="68" rx="3" fill="#FFFFFF" stroke="#3E4C59" stroke-width="1.2"/>
+<rect x="313" y="360" width="225" height="26" rx="3" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="425.5" y="378" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">clash_group_course</text>
+<text x="319" y="401" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="340" y="401" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">clash_group_id</text>
+<text x="532" y="401" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int, FK</text>
+<text x="319" y="419" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="340" y="419" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">courses_id</text>
+<text x="532" y="419" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int, FK</text>
+<rect x="615" y="15" width="225" height="68" rx="3" fill="#FFFFFF" stroke="#3E4C59" stroke-width="1.2"/>
+<rect x="615" y="15" width="225" height="26" rx="3" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="727.5" y="33" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">course_group_fixed_hall</text>
+<text x="621" y="56" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="642" y="56" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">course_group_id</text>
+<text x="834" y="56" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int, FK</text>
+<text x="621" y="74" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="642" y="74" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">fixed_halls_id</text>
+<text x="834" y="74" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int, FK</text>
+<rect x="615" y="150" width="225" height="140" rx="3" fill="#FFFFFF" stroke="#3E4C59" stroke-width="1.2"/>
+<rect x="615" y="150" width="225" height="26" rx="3" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="727.5" y="168" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">halls</text>
+<text x="621" y="191" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="642" y="191" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">id</text>
+<text x="834" y="191" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="621" y="209" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="642" y="209" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">capacity</text>
+<text x="834" y="209" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="621" y="227" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="642" y="227" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">code</text>
+<text x="834" y="227" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text</text>
+<text x="621" y="245" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="642" y="245" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">equipment</text>
+<text x="834" y="245" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<text x="621" y="263" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="642" y="263" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">has_computers</text>
+<text x="834" y="263" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">bool</text>
+<text x="621" y="281" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="642" y="281" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">is_active</text>
+<text x="834" y="281" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">bool</text>
+<rect x="615" y="360" width="225" height="86" rx="3" fill="#FFFFFF" stroke="#3E4C59" stroke-width="1.2"/>
+<rect x="615" y="360" width="225" height="26" rx="3" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="727.5" y="378" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">hall_aliases</text>
+<text x="621" y="401" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="642" y="401" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">id</text>
+<text x="834" y="401" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="621" y="419" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="642" y="419" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">alias</text>
+<text x="834" y="419" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text</text>
+<text x="621" y="437" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">FK</text>
+<text x="642" y="437" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">hall_id</text>
+<text x="834" y="437" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="239" y="54" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">*</text>
+<text x="309" y="54" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="end" fill="#1F2933" font-weight="bold">1</text>
+<text x="731.5" y="355" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">*</text>
+<text x="731.5" y="304" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">1</text>
+<text x="239" y="193.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">*</text>
+<text x="309" y="193.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="end" fill="#1F2933" font-weight="bold">1</text>
+<text x="309" y="390" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="end" fill="#1F2933" font-weight="bold">*</text>
+<text x="239" y="390" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">1</text>
+<text x="429.5" y="355" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">*</text>
+<text x="429.5" y="259" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">1</text>
+<text x="611" y="45" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="end" fill="#1F2933" font-weight="bold">*</text>
+<text x="542" y="45" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">1</text>
+<text x="731.5" y="97" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">*</text>
+<text x="731.5" y="145" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">1</text>
+</svg>

@@ -1,0 +1,72 @@
+# --- University originals: kept local. The .xlsm workbooks contain a VBA macro with a password. ---
+# Macro-free copies are in SourceData/, which is local too.
+ApiData/
+# Published research papers (third-party copyright) — keep local
+Docs/Papers/
+
+# --- Separate repository (has its own git history and GitHub remote) ---
+htu-timetabling/
+
+# --- Office / OS temporary files ---
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- .NET ---
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+*.trx
+appsettings.*.local.json
+
+# --- Node ---
+node_modules/
+dist/
+*.tsbuildinfo
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+
+# --- Secrets and local settings ---
+.env
+.env.*
+*.pfx
+*.key
+.claude/settings.local.json
+# The deployment's placeholder file is safe to commit; the real deploy/.env is not (D-75, D-77).
+!deploy/.env.example
+
+# --- Private: university data, instructor names and internal project documents. Local only, never commit. ---
+/SourceData/
+/Docs/
+/Sign-off/
+/Analysis/
+/Benchmark/*.xlsx
+/Benchmark/_build/
+/Benchmark/Results/**/timetables/
+/Benchmark/Results/**/database/
+*.dump
+*.xlsm
+/htu-timetabling-api/src/Timetabling.Infrastructure/Import/Reference/import-reference.json
+/PROJECT_SPECIFICATION.md
+/AGREED_DECISIONS.md
+/DEVELOPMENT_LOG.md
+/SIGN_OFF_BRIEF.md
+/PENDING_ITEMS*.docx
+/STAKEHOLDER_QUESTIONNAIRE.*
+/PARTNER_GUIDE.md
+/DEMO_SCRIPT.md
+/QUICK_GUIDE.md
+/Documentation/Contract_D-83.md
+/Documentation/Prompt_FE-84_Other_Schools.md
+# AI-assistant working files
+/CLAUDE.md
+/.claude/
+/skills-lock.json

@@ -1,0 +1,40 @@
+# Caddy, the only public service of the Azure copy (D-75). HTTPS only (D-77): Caddy gets and renews a free
+# Let's Encrypt certificate for the site by itself and redirects every http:// request to https://.
+# SITE_ADDRESS and WWW_ADDRESS come from deploy/.env; the defaults are the real domain.
+(app) {
+	encode zstd gzip
+	header {
+		# Browsers keep using HTTPS for a year (D-77). .app domains are HTTPS-only in browsers anyway.
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options nosniff
+		X-Frame-Options DENY
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+
+	# The API on the same domain, so the cookie login and antiforgery keep working (D-32).
+	# Caddy sends X-Forwarded-For and X-Forwarded-Proto; the API reads them (ReverseProxy__Enabled).
+	handle /api/* {
+		reverse_proxy api:8080
+	}
+
+	# The built frontend. Unknown paths get index.html (single-page app).
+	handle {
+		root * /srv
+		@assets path /assets/*
+		header @assets Cache-Control "public, max-age=31536000, immutable"
+		@page not path /assets/*
+		header @page Cache-Control "no-cache"
+		try_files {path} /index.html
+		file_server
+	}
+}
+
+{$SITE_ADDRESS:htu-timetabling.app} {
+	import app
+}
+
+# www goes to the main address.
+{$WWW_ADDRESS:www.htu-timetabling.app} {
+	redir {$SITE_URL:https://htu-timetabling.app}{uri} permanent
+}

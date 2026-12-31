@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="560" viewBox="0 0 880 560" role="img">
+<title>How the two solvers and the evaluator fit together</title>
+<rect width="880" height="560" fill="#FFFFFF"/>
+<polyline points="220,62 310,62" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="310.0,62.0 300.0,66.5 300.0,57.5" fill="#3E4C59"/>
+<polyline points="570,62 660,62" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="660.0,62.0 650.0,66.5 650.0,57.5" fill="#3E4C59"/>
+<polyline points="720,104 720,128 290,128 290,190" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="290.0,190.0 285.5,180.0 294.5,180.0" fill="#3E4C59"/>
+<polyline points="760,104 760,150 740,150 740,190" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="740.0,190.0 735.5,180.0 744.5,180.0" fill="#3E4C59"/>
+<polyline points="230,280 230,312 362,312 362,345" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="362.0,345.0 357.5,335.0 366.5,335.0" fill="#3E4C59"/>
+<polyline points="560,280 560,312 518,312 518,345" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="518.0,345.0 513.5,335.0 522.5,335.0" fill="#3E4C59"/>
+<polyline points="440,407 440,460" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="440.0,460.0 435.5,450.0 444.5,450.0" fill="#3E4C59"/>
+<polyline points="130,407 130,501 310,501" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="310.0,501.0 300.0,505.5 300.0,496.5" fill="#3E4C59"/>
+<polyline points="570,501 660,501" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="660.0,501.0 650.0,505.5 650.0,496.5" fill="#3E4C59"/>
+<polyline points="770,280 770,430 520,430 520,460" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="520.0,460.0 515.5,450.0 524.5,450.0" fill="#3E4C59"/>
+<polyline points="520,460 520,430 770,430 770,280" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="770.0,280.0 774.5,290.0 765.5,290.0" fill="#3E4C59"/>
+<path d="M20,29 A100,9 0 0 1 220,29 V95 A100,9 0 0 1 20,95 Z" fill="#EFEAF8" stroke="#3E4C59" stroke-width="1.2"/>
+<path d="M20,29 A100,9 0 0 0 220,29" fill="none" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="120" y="62.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Database</text>
+<text x="120" y="79.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">term, offering, rules</text>
+<rect x="310" y="20" width="260" height="84" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="440" y="49" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">ProblemInstance</text>
+<text x="440" y="66" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">a fixed snapshot of one term with weights</text>
+<text x="440" y="83" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">and locks</text>
+<rect x="660" y="20" width="200" height="84" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="760" y="49" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Domains</text>
+<text x="760" y="66" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">allowed times, halls and</text>
+<text x="760" y="83" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">instructors per section</text>
+<rect x="80" y="190" width="300" height="90" rx="4" fill="#FFF3D6" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="230" y="222" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">CP-SAT solver</text>
+<text x="230" y="239" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">exact search with constraints; gives a lower</text>
+<text x="230" y="256" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">bound</text>
+<rect x="500" y="190" width="300" height="90" rx="4" fill="#FFF3D6" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="650" y="230.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Genetic algorithm</text>
+<text x="650" y="247.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">improves many timetables step by step</text>
+<rect x="310" y="345" width="260" height="62" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="440" y="371.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Timetable</text>
+<text x="440" y="388.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">one time, hall and instructor per section</text>
+<rect x="310" y="460" width="260" height="82" rx="4" fill="#E6F4EA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="440" y="488" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Shared evaluator</text>
+<text x="440" y="505" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">hard violations, soft penalty, unassigned</text>
+<text x="440" y="522" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">sections</text>
+<rect x="20" y="345" width="220" height="62" rx="4" fill="#F1F3F5" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="130" y="371.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Manual or imported timetable</text>
+<text x="130" y="388.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">moves, SourceData</text>
+<rect x="660" y="452" width="200" height="98" rx="4" fill="#F1F3F5" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="760" y="479.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" font-weight="bold">Used by</text>
+<text x="760" y="496.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">run result, manual check,</text>
+<text x="760" y="513.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">review, reports, export,</text>
+<text x="760" y="530.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">benchmark</text>
+<rect x="591.858" y="484" width="46.285" height="34" fill="#FFFFFF"/>
+<text x="615" y="497" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">one</text>
+<text x="615" y="513" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">verdict</text>
+<rect x="722.288" y="333" width="95.425" height="34" fill="#FFFFFF"/>
+<text x="770" y="346" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">fitness of every</text>
+<text x="770" y="362" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">timetable</text>
+</svg>

@@ -1,0 +1,9 @@
+# Applies to the API image's build context (htu-timetabling-api/). Keep secrets and build output out of it.
+**/bin/
+**/obj/
+**/artifacts/
+**/TestResults/
+**/.env
+**/.env.*
+**/*.user
+tests/

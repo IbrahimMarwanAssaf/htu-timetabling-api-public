@@ -1,0 +1,1876 @@
+{
+ "_about": "Course reference data for the Excel importer, without instructor names. The build uses it when the private import-reference.json is absent.",
+ "courseGroups": [
+  {
+   "label": "FoC",
+   "title": "Fundamentals of Computing",
+   "codes": [
+    "303131",
+    "40303130"
+   ],
+   "pearson": "None",
+   "needsComputers": true,
+   "fixedHalls": [
+    "IJC-01",
+    "IJC-02"
+   ],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Programming",
+   "title": "Programming",
+   "codes": [
+    "201181",
+    "40201100"
+   ],
+   "pearson": "HNC",
+   "needsComputers": true,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Networking",
+   "title": "Networking",
+   "codes": [
+    "203181",
+    "10203180"
+   ],
+   "pearson": "HNC",
+   "needsComputers": true,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Security",
+   "title": "Security",
+   "codes": [
+    "203281",
+    "203280",
+    "10203280"
+   ],
+   "pearson": "HNC",
+   "needsComputers": true,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "DS Prog.",
+   "title": "Data Science Programming",
+   "codes": [
+    "204281",
+    "10204281"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "DB",
+   "title": "Database Design & Development",
+   "codes": [
+    "204282",
+    "10204282"
+   ],
+   "pearson": "HNC",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Prin. DS",
+   "title": "Principles of Data Science and Computing Systems",
+   "codes": [
+    "204280",
+    "10204280"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "SDLC",
+   "title": "Software Development Lifecycles",
+   "codes": [
+    "201220",
+    "40201220"
+   ],
+   "pearson": "HNC",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Website",
+   "title": "Website Design & Development",
+   "codes": [
+    "201260",
+    "40201260"
+   ],
+   "pearson": "HNC",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Planning",
+   "title": "Planning a Computing Project",
+   "codes": [
+    "201294",
+    "40201290"
+   ],
+   "pearson": "HNC",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "AI",
+   "title": "Fundamentals of AI & Intelligent Systems",
+   "codes": [
+    "204251",
+    "10204250"
+   ],
+   "pearson": "HNC",
+   "needsComputers": true,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Adv. Prog.",
+   "title": "Advanced Programming",
+   "codes": [
+    "201204",
+    "40201200"
+   ],
+   "pearson": "HND",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "DA",
+   "title": "Data Analytics",
+   "codes": [
+    "10204210"
+   ],
+   "pearson": "HNC",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "NS",
+   "title": "Network Security",
+   "codes": [
+    "203212",
+    "10203210",
+    "30201210"
+   ],
+   "pearson": "HND",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "DS",
+   "title": "Data Structures & Algorithms",
+   "codes": [
+    "40201201",
+    "30202200"
+   ],
+   "pearson": "HND",
+   "needsComputers": true,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Org.",
+   "title": "Computer Organization and Design",
+   "codes": [
+    "201342",
+    "10203380"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "BPS",
+   "title": "Business Process Support",
+   "codes": [
+    "204313"
+   ],
+   "pearson": "HND",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "EH",
+   "title": "Ethical Hacking",
+   "codes": [
+    "203364",
+    "10203362"
+   ],
+   "pearson": "None",
+   "needsComputers": true,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "ML",
+   "title": "Machine Learning",
+   "codes": [
+    "204352",
+    "10204350",
+    "30202250"
+   ],
+   "pearson": "HND",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "CRP",
+   "title": "Computing Research Project",
+   "codes": [
+    "201393",
+    "201391",
+    "40201391",
+    "30202290"
+   ],
+   "pearson": "HND",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": true,
+   "meetingSlots": 1
+  },
+  {
+   "label": "OS",
+   "title": "Operating Systems",
+   "codes": [
+    "40201341"
+   ],
+   "pearson": "HND",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Risk",
+   "title": "Risk Analysis and System Testing",
+   "codes": [
+    "203301",
+    "203400"
+   ],
+   "pearson": "HND",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Forensics",
+   "title": "Forensics",
+   "codes": [
+    "203363",
+    "10203361",
+    "30202240"
+   ],
+   "pearson": "HND",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "ISM",
+   "title": "Information Security Management",
+   "codes": [
+    "203302",
+    "10203300"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Deep Learning",
+   "title": "Deep Learning",
+   "codes": [
+    "204354",
+    "10204450"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Big Data",
+   "title": "Big Data Analytics and Visualization",
+   "codes": [
+    "204311"
+   ],
+   "pearson": "HND",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Cloud",
+   "title": "Cloud Computing",
+   "codes": [
+    "40201450"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "PT",
+   "title": "Penetration Testing",
+   "codes": [
+    "203362",
+    "203360",
+    "10203360"
+   ],
+   "pearson": "None",
+   "needsComputers": true,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Crypto",
+   "title": "Cryptography",
+   "codes": [
+    "10203340"
+   ],
+   "pearson": "None",
+   "needsComputers": true,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "NLP",
+   "title": "Natural Language Processing / NLP and LLMs",
+   "codes": [
+    "204353",
+    "10204351"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "DM",
+   "title": "Data Mining",
+   "codes": [
+    "204430",
+    "10204310",
+    "30202232"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "IoT",
+   "title": "Internet of Things",
+   "codes": [
+    "40201441",
+    "30202452"
+   ],
+   "pearson": "None",
+   "needsComputers": true,
+   "fixedHalls": [
+    "S-212",
+    "S-214"
+   ],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "ERP",
+   "title": "ERP Systems",
+   "codes": [
+    "201420",
+    "40201320",
+    "30202421"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Secure Coding",
+   "title": "Secure Coding",
+   "codes": [
+    "203422",
+    "203420",
+    "10203220"
+   ],
+   "pearson": "None",
+   "needsComputers": true,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Sys Admin",
+   "title": "System Administration",
+   "codes": [
+    "203480"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "ML Op",
+   "title": "Data Engineering and ML Ops",
+   "codes": [
+    "204457",
+    "10204455"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "AD",
+   "title": "Application Development",
+   "codes": [
+    "40201360",
+    "30201260"
+   ],
+   "pearson": "HND",
+   "needsComputers": true,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "SAD",
+   "title": "Systems Analysis & Design",
+   "codes": [
+    "40201321",
+    "30202422"
+   ],
+   "pearson": "HND",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "SP",
+   "title": "Systems Programming",
+   "codes": [
+    "40201440",
+    "30201400"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "DB Prog.",
+   "title": "Database Programming",
+   "codes": [
+    "40201430",
+    "30201401"
+   ],
+   "pearson": "None",
+   "needsComputers": true,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "App. Ana. Mod.",
+   "title": "Applied Analytical Models",
+   "codes": [
+    "204412",
+    "10204412"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Simulation",
+   "title": "Modeling and Simulation",
+   "codes": [
+    "10204330"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "BI",
+   "title": "Business Intelligence",
+   "codes": [
+    "10204312",
+    "30202230"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "E-Comm",
+   "title": "E-Commerce",
+   "codes": [
+    "40201460"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "SSDD",
+   "title": "Secure System Design & Development",
+   "codes": [
+    "10203420"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Optimization",
+   "title": "Optimization Theory",
+   "codes": [
+    "10204454"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Game Design",
+   "title": "Game Design",
+   "codes": [
+    "201120"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 2
+  },
+  {
+   "label": "Games Eng.",
+   "title": "Games Engine & Scripting",
+   "codes": [
+    "40201362",
+    "201262",
+    "30201360"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 2
+  },
+  {
+   "label": ".Net",
+   "title": "Special Topics: .Net",
+   "codes": [
+    "201471",
+    "40201470"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "WEB APP.",
+   "title": "Special Topics: Web Applications",
+   "codes": [
+    "201471",
+    "40201470"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "BlockChain",
+   "title": "Special Topics: BlockChain",
+   "codes": [
+    "203471",
+    "10203470"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  },
+  {
+   "label": "Adv Prog DA",
+   "title": "Advanced Programming for Data Analysis",
+   "codes": [
+    "204310"
+   ],
+   "pearson": "None",
+   "needsComputers": false,
+   "fixedHalls": [],
+   "online": false,
+   "meetingSlots": 1
+  }
+ ],
+ "labelAliases": {
+  "Foc": "FoC",
+  "Risk Analysis and System Testing": "Risk",
+  "Big Data and Vis.": "Big Data"
+ },
+ "formCourseTitles": {
+  "Advance Programming": "Adv. Prog.",
+  "Application Development": "AD",
+  "Applied Analytical Models": "App. Ana. Mod.",
+  "Artificial Intelligence": "AI",
+  "Big Data & Visualization": "Big Data",
+  "Business Process Support": "BPS",
+  "Cloud Computing": "Cloud",
+  "Computer Organization & Design": "Org.",
+  "Computer Research Project": "CRP",
+  "Crypto": "Crypto",
+  "Data Analytics": "DA",
+  "Data Mining": "DM",
+  "Data Science Programming": "DS Prog.",
+  "Data Structures & Algorithms": "DS",
+  "Database Design & Development": "DB",
+  "Database Programming": "DB Prog.",
+  "Deep Learning": "Deep Learning",
+  "ERP Systems": "ERP",
+  "Ethical Hacking": "EH",
+  "Forensics": "Forensics",
+  "Fundamentals of Computing": "FoC",
+  "IOT": "IoT",
+  "Information Security Management": "ISM",
+  "Machine Learning": "ML",
+  "Modeling and Simulation": "Simulation",
+  "Natural Language Processing": "NLP",
+  "Network Security": "NS",
+  "Networking": "Networking",
+  "Operating Systems": "OS",
+  "Optimization Theory": "Optimization",
+  "Penetration Testing": "PT",
+  "Planning a Computing Project": "Planning",
+  "Principles of Data Science and Computing Systems": "Prin. DS",
+  "Programming": "Programming",
+  "Prototyping": null,
+  "Risk Analysis and System Testing": "Risk",
+  "SDLC": "SDLC",
+  "Secure coding": "Secure Coding",
+  "Security": "Security",
+  "Systems Analysis & Design": "SAD",
+  "Systems Programming": "SP",
+  "Website design and development": "Website",
+  "Bioinformatic": null,
+  "Special Topics (AI": "ST-AI",
+  "Cyber": "ST-CYS",
+  "CS)": "ST-CS",
+  "Others": null
+ },
+ "formSpecialTopics": {
+  "ST-CS": [
+   ".Net",
+   "WEB APP."
+  ],
+  "ST-CYS": [
+   "BlockChain"
+  ],
+  "ST-AI": []
+ },
+ "instructorNameAliases": {},
+ "formNameToInstructor": {},
+ "planCourses": [
+  {
+   "code": "40303130",
+   "elective": false,
+   "label": "FoC",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y1-S1"
+  },
+  {
+   "code": "10203180",
+   "elective": false,
+   "label": "Networking",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y1-S2"
+  },
+  {
+   "code": "40201100",
+   "elective": false,
+   "label": "Programming",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y1-S2"
+  },
+  {
+   "code": "40201290",
+   "elective": false,
+   "label": "Planning",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "40201220",
+   "elective": false,
+   "label": "SDLC",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "203280",
+   "elective": false,
+   "label": "Security",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "40201260",
+   "elective": false,
+   "label": "Website",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "40201200",
+   "elective": false,
+   "label": "Adv. Prog.",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "10204282",
+   "elective": false,
+   "label": "DB",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "40201201",
+   "elective": false,
+   "label": "DS",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "40201360",
+   "elective": false,
+   "label": "AD",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "201391",
+   "elective": false,
+   "label": "CRP",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "10203380",
+   "elective": false,
+   "label": "Org.",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "204313",
+   "elective": false,
+   "label": "BPS",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "40201320",
+   "elective": false,
+   "label": "ERP",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "40201362",
+   "elective": false,
+   "label": "Games Eng.",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "40201341",
+   "elective": false,
+   "label": "OS",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "40201321",
+   "elective": false,
+   "label": "SAD",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "201471",
+   "elective": true,
+   "label": ".Net",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "40201470",
+   "elective": true,
+   "label": ".Net",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "204251",
+   "elective": true,
+   "label": "AI",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "40201450",
+   "elective": true,
+   "label": "Cloud",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "10204210",
+   "elective": true,
+   "label": "DA",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "40201430",
+   "elective": false,
+   "label": "DB Prog.",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "40201460",
+   "elective": true,
+   "label": "E-Comm",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "40201441",
+   "elective": true,
+   "label": "IoT",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "40201440",
+   "elective": false,
+   "label": "SP",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "201471",
+   "elective": true,
+   "label": "WEB APP.",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "40201470",
+   "elective": true,
+   "label": "WEB APP.",
+   "plan": 2022,
+   "program": "CS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "40303130",
+   "elective": false,
+   "label": "FoC",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y1-S1"
+  },
+  {
+   "code": "10203180",
+   "elective": false,
+   "label": "Networking",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y1-S2"
+  },
+  {
+   "code": "40201100",
+   "elective": false,
+   "label": "Programming",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y1-S2"
+  },
+  {
+   "code": "40201290",
+   "elective": false,
+   "label": "Planning",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "40201220",
+   "elective": false,
+   "label": "SDLC",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "203280",
+   "elective": false,
+   "label": "Security",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "40201260",
+   "elective": false,
+   "label": "Website",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "10204282",
+   "elective": false,
+   "label": "DB",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "40201201",
+   "elective": false,
+   "label": "DS",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "10203210",
+   "elective": false,
+   "label": "NS",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "10203380",
+   "elective": false,
+   "label": "Org.",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "201391",
+   "elective": false,
+   "label": "CRP",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "10203362",
+   "elective": false,
+   "label": "EH",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "40201341",
+   "elective": false,
+   "label": "OS",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "204313",
+   "elective": false,
+   "label": "BPS",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "10203340",
+   "elective": false,
+   "label": "Crypto",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "10203361",
+   "elective": false,
+   "label": "Forensics",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "10203300",
+   "elective": false,
+   "label": "ISM",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "203360",
+   "elective": false,
+   "label": "PT",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "204251",
+   "elective": true,
+   "label": "AI",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "10203470",
+   "elective": true,
+   "label": "BlockChain",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "203471",
+   "elective": true,
+   "label": "BlockChain",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "40201450",
+   "elective": true,
+   "label": "Cloud",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "10204210",
+   "elective": true,
+   "label": "DA",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "203400",
+   "elective": false,
+   "label": "Risk",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "10203420",
+   "elective": true,
+   "label": "SSDD",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "203420",
+   "elective": false,
+   "label": "Secure Coding",
+   "plan": 2022,
+   "program": "CYS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "40303130",
+   "elective": false,
+   "label": "FoC",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y1-S1"
+  },
+  {
+   "code": "10203180",
+   "elective": false,
+   "label": "Networking",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y1-S2"
+  },
+  {
+   "code": "40201100",
+   "elective": false,
+   "label": "Programming",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y1-S2"
+  },
+  {
+   "code": "10204281",
+   "elective": false,
+   "label": "DS Prog.",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "40201290",
+   "elective": false,
+   "label": "Planning",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "204280",
+   "elective": false,
+   "label": "Prin. DS",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "203280",
+   "elective": false,
+   "label": "Security",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "204251",
+   "elective": false,
+   "label": "AI",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "10204210",
+   "elective": false,
+   "label": "DA",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "10204282",
+   "elective": false,
+   "label": "DB",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "40201201",
+   "elective": false,
+   "label": "DS",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "40201220",
+   "elective": false,
+   "label": "SDLC",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "201391",
+   "elective": false,
+   "label": "CRP",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "204430",
+   "elective": false,
+   "label": "DM",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "10204350",
+   "elective": false,
+   "label": "ML",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "204313",
+   "elective": false,
+   "label": "BPS",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "10204351",
+   "elective": false,
+   "label": "NLP",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "40201341",
+   "elective": false,
+   "label": "OS",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "10204330",
+   "elective": false,
+   "label": "Simulation",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "204412",
+   "elective": true,
+   "label": "App. Ana. Mod.",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "204311",
+   "elective": false,
+   "label": "Big Data",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "40201450",
+   "elective": true,
+   "label": "Cloud",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "10204450",
+   "elective": false,
+   "label": "Deep Learning",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "10204455",
+   "elective": true,
+   "label": "ML Op",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "10204454",
+   "elective": true,
+   "label": "Optimization",
+   "plan": 2022,
+   "program": "DSAI",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "303131",
+   "elective": false,
+   "label": "FoC",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y1-S1"
+  },
+  {
+   "code": "203181",
+   "elective": false,
+   "label": "Networking",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y1-S2"
+  },
+  {
+   "code": "201181",
+   "elective": false,
+   "label": "Programming",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y1-S2"
+  },
+  {
+   "code": "203281",
+   "elective": false,
+   "label": "Security",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y1-S2"
+  },
+  {
+   "code": "204282",
+   "elective": false,
+   "label": "DB",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "204281",
+   "elective": false,
+   "label": "DS Prog.",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "204251",
+   "elective": false,
+   "label": "AI",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "201204",
+   "elective": false,
+   "label": "Adv. Prog.",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "201294",
+   "elective": false,
+   "label": "Planning",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "201220",
+   "elective": false,
+   "label": "SDLC",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "201260",
+   "elective": false,
+   "label": "Website",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "204313",
+   "elective": false,
+   "label": "BPS",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "40201201",
+   "elective": false,
+   "label": "DS",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "201342",
+   "elective": false,
+   "label": "Org.",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "201393",
+   "elective": false,
+   "label": "CRP",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "40201341",
+   "elective": false,
+   "label": "OS",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "203301",
+   "elective": false,
+   "label": "Risk",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "40201450",
+   "elective": false,
+   "label": "Cloud",
+   "plan": 2026,
+   "program": "CS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "303131",
+   "elective": false,
+   "label": "FoC",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y1-S1"
+  },
+  {
+   "code": "203181",
+   "elective": false,
+   "label": "Networking",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y1-S2"
+  },
+  {
+   "code": "201181",
+   "elective": false,
+   "label": "Programming",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y1-S2"
+  },
+  {
+   "code": "203281",
+   "elective": false,
+   "label": "Security",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y1-S2"
+  },
+  {
+   "code": "204282",
+   "elective": false,
+   "label": "DB",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "204281",
+   "elective": false,
+   "label": "DS Prog.",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "204251",
+   "elective": false,
+   "label": "AI",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "203212",
+   "elective": false,
+   "label": "NS",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "201294",
+   "elective": false,
+   "label": "Planning",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "201220",
+   "elective": false,
+   "label": "SDLC",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "201260",
+   "elective": false,
+   "label": "Website",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "204313",
+   "elective": false,
+   "label": "BPS",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "40201201",
+   "elective": false,
+   "label": "DS",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "203364",
+   "elective": false,
+   "label": "EH",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "201393",
+   "elective": false,
+   "label": "CRP",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "203363",
+   "elective": false,
+   "label": "Forensics",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "203302",
+   "elective": false,
+   "label": "ISM",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "40201341",
+   "elective": false,
+   "label": "OS",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "10203340",
+   "elective": false,
+   "label": "Crypto",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "203362",
+   "elective": false,
+   "label": "PT",
+   "plan": 2026,
+   "program": "CYS",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "303131",
+   "elective": false,
+   "label": "FoC",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y1-S1"
+  },
+  {
+   "code": "203181",
+   "elective": false,
+   "label": "Networking",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y1-S2"
+  },
+  {
+   "code": "201181",
+   "elective": false,
+   "label": "Programming",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y1-S2"
+  },
+  {
+   "code": "203281",
+   "elective": false,
+   "label": "Security",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y1-S2"
+  },
+  {
+   "code": "204282",
+   "elective": false,
+   "label": "DB",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "204281",
+   "elective": false,
+   "label": "DS Prog.",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "204280",
+   "elective": false,
+   "label": "Prin. DS",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y2-S1"
+  },
+  {
+   "code": "204251",
+   "elective": false,
+   "label": "AI",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "10204210",
+   "elective": false,
+   "label": "DA",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "201294",
+   "elective": false,
+   "label": "Planning",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "201220",
+   "elective": false,
+   "label": "SDLC",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "201260",
+   "elective": false,
+   "label": "Website",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y2-S2"
+  },
+  {
+   "code": "204313",
+   "elective": false,
+   "label": "BPS",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "40201201",
+   "elective": false,
+   "label": "DS",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "204352",
+   "elective": false,
+   "label": "ML",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y3-S1"
+  },
+  {
+   "code": "204311",
+   "elective": false,
+   "label": "Big Data",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "201393",
+   "elective": false,
+   "label": "CRP",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "204354",
+   "elective": false,
+   "label": "Deep Learning",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "40201341",
+   "elective": false,
+   "label": "OS",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y3-S2"
+  },
+  {
+   "code": "204430",
+   "elective": false,
+   "label": "DM",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y4-S2"
+  },
+  {
+   "code": "204353",
+   "elective": false,
+   "label": "NLP",
+   "plan": 2026,
+   "program": "DSAI",
+   "semester": "Y4-S2"
+  }
+ ],
+ "allowedByAdmin": {},
+ "_aboutInitialRanks": "Empty here: names and ranks are only in the private file.",
+ "initialRanks": {}
+}

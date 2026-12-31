@@ -1,0 +1,42 @@
+// Sample data: every course, code, time, group, size and hall below is invented. It only shows the format.
+// See placeholders.md. The command refuses this file unless --allow-sample is given.
+{
+  "sampleData": true,
+  "placeholders": [
+    {
+      // (a) The other school gave fixed times: they are locked.
+      "label": "Sample English",
+      "title": "Sample data: English course",
+      "codes": ["SAMPLE-ENG"],
+      "mode": "Agreed",
+      "meetingSlots": 1,
+      "groups": [
+        { "program": "CS", "plan": 2026, "yearLevel": 1 },
+        { "program": "CYS", "plan": 2026, "yearLevel": 1 }
+      ],
+      "sections": [
+        { "number": 1, "agreed": { "days": "SUN/WED", "slot": 2 } },
+        { "number": 2, "size": 25, "hall": "S-207", "agreed": { "days": "MON/THU", "slot": 4 } }
+      ]
+    },
+    {
+      // (b) The system proposes the times.
+      "label": "Sample Arabic",
+      "title": "Sample data: Arabic course",
+      "mode": "Proposed",
+      "meetingSlots": 1,
+      "groups": [{ "program": "CS", "plan": 2026, "yearLevel": 1 }],
+      "sections": [{ "number": 1 }, { "number": 2 }]
+    },
+    {
+      // Bootcamp: two 3-hour blocks (slots 1 and 2) on SUN and WED, and the 1-hour session on TUE in slot 5.
+      "label": "Sample Bootcamp",
+      "title": "Sample data: Bootcamp",
+      "mode": "Agreed",
+      "meetingSlots": 2,
+      "bootcamp": true,
+      "groups": [{ "program": "CS", "plan": 2022, "yearLevel": 3 }],
+      "sections": [{ "number": 1, "agreed": { "days": "SUN/WED+TUE", "slot": 1, "sessionSlot": 5 } }]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+# The whole system on one Ubuntu 24.04 VM, at any provider (D-75, D-80; the Azure copy): PostgreSQL, the API and Caddy. Only Caddy is public (80, 443).
+# Secrets come from deploy/.env on the VM (copy .env.example), never from Git (D-77).
+#   docker compose up -d --build        build and start
+# The 'migrate' service applies the database migrations on every 'up', before the API starts.
+name: htu
+
+services:
+  db:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: htu
+      POSTGRES_DB: htu_timetabling
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in deploy/.env}
+    volumes:
+      # postgres:18 keeps its data under /var/lib/postgresql/18/...; the volume covers the whole folder.
+      - db-data:/var/lib/postgresql
+    # No 'ports': the database is reachable only from the API on the internal network.
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U htu -d htu_timetabling"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  # Applies the EF Core migrations once, then exits; the API starts after it succeeded.
+  migrate:
+    image: htu-api
+    build: &api-build
+      context: ../htu-timetabling-api
+      dockerfile: ../deploy/api.Dockerfile
+    command: ["migrate"]
+    environment: &api-env
+      ConnectionStrings__Timetabling: "Host=db;Port=5432;Database=htu_timetabling;Username=htu;Password=${DB_PASSWORD};Gss Encryption Mode=Disable"
+      ReverseProxy__Enabled: "true"
+      # AI assistant (FR-045, D-70): Off unless deploy/.env says OpenAiCompatible and gives the key.
+      # Names are coded before anything is sent (D-71, D-77).
+      Assistant__Provider: ${HTU_AI_PROVIDER:-Off}
+      Assistant__ApiKey: ${HTU_AI_KEY:-}
+      # Default solver threads of a run: the VM's vCPUs (4 on the Azure copy, D-80). A run started with its own
+      # 'workers' value still uses that.
+      Solver__Workers: ${SOLVER_WORKERS:-4}
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: "no"
+
+  api:
+    image: htu-api
+    build: *api-build
+    restart: unless-stopped
+    environment: *api-env
+    volumes:
+      - api-keys:/home/app/.aspnet/DataProtection-Keys
+    # No 'ports': only Caddy reaches it (that is why ReverseProxy__Enabled may trust the forwarded headers).
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  web:
+    build:
+      context: .
+      dockerfile: web.Dockerfile
+      additional_contexts:
+        # The partner's frontend, cloned next to this repository's folders (see README). Read only.
+        frontend: ${FRONTEND_DIR:-../htu-timetabling/frontend}
+    restart: unless-stopped
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-htu-timetabling.app}
+      WWW_ADDRESS: ${WWW_ADDRESS:-www.htu-timetabling.app}
+      SITE_URL: ${SITE_URL:-https://htu-timetabling.app}
+    ports:
+      - "${HTTP_PORT:-80}:80"
+      - "${HTTPS_PORT:-443}:443"
+      - "${HTTPS_PORT:-443}:443/udp"
+    volumes:
+      # Certificates and Caddy's own state: kept, so a restart does not ask Let's Encrypt again.
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - api
+
+volumes:
+  db-data:
+  api-keys:
+  caddy-data:
+  caddy-config:

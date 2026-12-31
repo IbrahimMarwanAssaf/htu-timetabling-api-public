@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img">
+<title>Local accounts and roles (ASP.NET Core Identity)</title>
+<rect width="880" height="420" fill="#FFFFFF"/>
+<polyline points="747.5,285 747.5,234" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polyline points="250,67 305,67" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polyline points="250,202 305,202" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polyline points="747.5,83 747.5,130" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polyline points="625,49 565,49" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polyline points="250,328 305,328" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<rect x="10" y="15" width="240" height="104" rx="3" fill="#FFFFFF" stroke="#3E4C59" stroke-width="1.2"/>
+<rect x="10" y="15" width="240" height="26" rx="3" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="130" y="33" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">user_claims</text>
+<text x="16" y="56" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="37" y="56" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">id</text>
+<text x="244" y="56" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="16" y="74" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="37" y="74" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">claim_type</text>
+<text x="244" y="74" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<text x="16" y="92" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="37" y="92" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">claim_value</text>
+<text x="244" y="92" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<text x="16" y="110" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">FK</text>
+<text x="37" y="110" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">user_id</text>
+<text x="244" y="110" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text</text>
+<rect x="10" y="150" width="240" height="104" rx="3" fill="#FFFFFF" stroke="#3E4C59" stroke-width="1.2"/>
+<rect x="10" y="150" width="240" height="26" rx="3" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="130" y="168" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">user_logins</text>
+<text x="16" y="191" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="37" y="191" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">login_provider</text>
+<text x="244" y="191" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text</text>
+<text x="16" y="209" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="37" y="209" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">provider_key</text>
+<text x="244" y="209" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text</text>
+<text x="16" y="227" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="37" y="227" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">provider_display_name</text>
+<text x="244" y="227" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<text x="16" y="245" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">FK</text>
+<text x="37" y="245" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">user_id</text>
+<text x="244" y="245" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text</text>
+<rect x="10" y="285" width="240" height="104" rx="3" fill="#FFFFFF" stroke="#3E4C59" stroke-width="1.2"/>
+<rect x="10" y="285" width="240" height="26" rx="3" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="130" y="303" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">user_tokens</text>
+<text x="16" y="326" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="37" y="326" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">user_id</text>
+<text x="244" y="326" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text, FK</text>
+<text x="16" y="344" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="37" y="344" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">login_provider</text>
+<text x="244" y="344" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text</text>
+<text x="16" y="362" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="37" y="362" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">name</text>
+<text x="244" y="362" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text</text>
+<text x="16" y="380" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="37" y="380" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">value</text>
+<text x="244" y="380" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<rect x="305" y="15" width="260" height="356" rx="3" fill="#FFFFFF" stroke="#3E4C59" stroke-width="1.2"/>
+<rect x="305" y="15" width="260" height="26" rx="3" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="435" y="33" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">users</text>
+<text x="311" y="56" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="332" y="56" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">id</text>
+<text x="559" y="56" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text</text>
+<text x="311" y="74" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="332" y="74" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">access_failed_count</text>
+<text x="559" y="74" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="311" y="92" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="332" y="92" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">concurrency_stamp</text>
+<text x="559" y="92" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<text x="311" y="110" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="332" y="110" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">created_at</text>
+<text x="559" y="110" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">timestamptz</text>
+<text x="311" y="128" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="332" y="128" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">email</text>
+<text x="559" y="128" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<text x="311" y="146" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="332" y="146" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">email_confirmed</text>
+<text x="559" y="146" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">bool</text>
+<text x="311" y="164" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">FK</text>
+<text x="332" y="164" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">instructor_id</text>
+<text x="559" y="164" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">to instructors?</text>
+<text x="311" y="182" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="332" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">is_active</text>
+<text x="559" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">bool</text>
+<text x="311" y="200" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="332" y="200" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">lockout_enabled</text>
+<text x="559" y="200" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">bool</text>
+<text x="311" y="218" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="332" y="218" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">lockout_end</text>
+<text x="559" y="218" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">timestamptz?</text>
+<text x="311" y="236" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="332" y="236" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">normalized_email</text>
+<text x="559" y="236" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<text x="311" y="254" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="332" y="254" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">normalized_user_name</text>
+<text x="559" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<text x="311" y="272" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="332" y="272" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">password_hash</text>
+<text x="559" y="272" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<text x="311" y="290" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="332" y="290" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">phone_number</text>
+<text x="559" y="290" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<text x="311" y="308" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="332" y="308" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">phone_number_confirmed</text>
+<text x="559" y="308" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">bool</text>
+<text x="311" y="326" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="332" y="326" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">security_stamp</text>
+<text x="559" y="326" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<text x="311" y="344" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="332" y="344" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">two_factor_enabled</text>
+<text x="559" y="344" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">bool</text>
+<text x="311" y="362" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="332" y="362" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">user_name</text>
+<text x="559" y="362" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<rect x="625" y="15" width="245" height="68" rx="3" fill="#FFFFFF" stroke="#3E4C59" stroke-width="1.2"/>
+<rect x="625" y="15" width="245" height="26" rx="3" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="747.5" y="33" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">user_roles</text>
+<text x="631" y="56" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="652" y="56" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">user_id</text>
+<text x="864" y="56" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text, FK</text>
+<text x="631" y="74" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="652" y="74" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">role_id</text>
+<text x="864" y="74" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text, FK</text>
+<rect x="625" y="130" width="245" height="104" rx="3" fill="#FFFFFF" stroke="#3E4C59" stroke-width="1.2"/>
+<rect x="625" y="130" width="245" height="26" rx="3" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="747.5" y="148" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">roles</text>
+<text x="631" y="171" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="652" y="171" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">id</text>
+<text x="864" y="171" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text</text>
+<text x="631" y="189" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="652" y="189" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">concurrency_stamp</text>
+<text x="864" y="189" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<text x="631" y="207" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="652" y="207" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">name</text>
+<text x="864" y="207" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<text x="631" y="225" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="652" y="225" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">normalized_name</text>
+<text x="864" y="225" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<rect x="625" y="285" width="245" height="104" rx="3" fill="#FFFFFF" stroke="#3E4C59" stroke-width="1.2"/>
+<rect x="625" y="285" width="245" height="26" rx="3" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="747.5" y="303" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">role_claims</text>
+<text x="631" y="326" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">PK</text>
+<text x="652" y="326" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">id</text>
+<text x="864" y="326" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">int</text>
+<text x="631" y="344" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="652" y="344" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">claim_type</text>
+<text x="864" y="344" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<text x="631" y="362" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold"></text>
+<text x="652" y="362" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">claim_value</text>
+<text x="864" y="362" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text?</text>
+<text x="631" y="380" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" fill="#52606D" font-weight="bold">FK</text>
+<text x="652" y="380" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933">role_id</text>
+<text x="864" y="380" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" fill="#52606D">text</text>
+<text x="751.5" y="280" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">*</text>
+<text x="751.5" y="248" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">1</text>
+<text x="254" y="63" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">*</text>
+<text x="301" y="63" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="end" fill="#1F2933" font-weight="bold">1</text>
+<text x="254" y="198" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">*</text>
+<text x="301" y="198" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="end" fill="#1F2933" font-weight="bold">1</text>
+<text x="751.5" y="97" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">*</text>
+<text x="751.5" y="125" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">1</text>
+<text x="621" y="45" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="end" fill="#1F2933" font-weight="bold">*</text>
+<text x="569" y="45" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">1</text>
+<text x="254" y="324" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#1F2933" font-weight="bold">*</text>
+<text x="301" y="324" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="end" fill="#1F2933" font-weight="bold">1</text>
+</svg>

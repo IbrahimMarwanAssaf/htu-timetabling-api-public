@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1084" viewBox="0 0 900 1084" role="img">
+<title>One optimisation run</title>
+<rect width="900" height="1084" fill="#FFFFFF"/>
+<line x1="812" y1="50" x2="812" y2="1080" stroke="#9AA5B1" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="631" y1="50" x2="631" y2="1080" stroke="#9AA5B1" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="450" y1="50" x2="450" y2="1080" stroke="#9AA5B1" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="269" y1="50" x2="269" y2="1080" stroke="#9AA5B1" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="88" y1="50" x2="88" y2="1080" stroke="#9AA5B1" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="88,126 269,126" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="269.0,126.0 259.0,130.5 259.0,121.5" fill="#3E4C59"/>
+<polyline points="269,148 295,148 295,170 270,170" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="270.0,170.0 280.0,165.5 280.0,174.5" fill="#3E4C59"/>
+<polyline points="269,206 450,206" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="450.0,206.0 440.0,210.5 440.0,201.5" fill="#3E4C59"/>
+<polyline points="269,242 631,242" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="631.0,242.0 621.0,246.5 621.0,237.5" fill="#3E4C59"/>
+<polyline points="269,294 88,294" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="88.0,294.0 98.0,289.5 98.0,298.5" fill="#3E4C59"/>
+<polyline points="631,368 450,368" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="450.0,368.0 460.0,363.5 460.0,372.5" fill="#3E4C59"/>
+<polyline points="450,420 631,420" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="631.0,420.0 621.0,424.5 621.0,415.5" fill="#3E4C59"/>
+<polyline points="631,472 812,472" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="812.0,472.0 802.0,476.5 802.0,467.5" fill="#3E4C59"/>
+<polyline points="812,554 631,554" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="631.0,554.0 641.0,549.5 641.0,558.5" fill="#3E4C59"/>
+<polyline points="631,590 450,590" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="450.0,590.0 460.0,585.5 460.0,594.5" fill="#3E4C59"/>
+<polyline points="88,626 269,626" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="269.0,626.0 259.0,630.5 259.0,621.5" fill="#3E4C59"/>
+<polyline points="269,662 88,662" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="88.0,662.0 98.0,657.5 98.0,666.5" fill="#3E4C59"/>
+<polyline points="88,740 269,740" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="269.0,740.0 259.0,744.5 259.0,735.5" fill="#3E4C59"/>
+<polyline points="269,776 631,776" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="631.0,776.0 621.0,780.5 621.0,771.5" fill="#3E4C59"/>
+<polyline points="631,828 812,828" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="812.0,828.0 802.0,832.5 802.0,823.5" fill="#3E4C59"/>
+<polyline points="812,876 631,876" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="631.0,876.0 641.0,871.5 641.0,880.5" fill="#3E4C59"/>
+<polyline points="631,974 450,974" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="450.0,974.0 460.0,969.5 460.0,978.5" fill="#3E4C59"/>
+<polyline points="631,1052 450,1052" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="450.0,1052.0 460.0,1047.5 460.0,1056.5" fill="#3E4C59"/>
+<rect x="7" y="486" width="886" height="190" rx="0" fill="none" stroke="#7B8794" stroke-width="1.1"/>
+<rect x="7" y="688" width="886" height="154" rx="0" fill="none" stroke="#7B8794" stroke-width="1.1"/>
+<rect x="7" y="890" width="886" height="176" rx="0" fill="none" stroke="#7B8794" stroke-width="1.1"/>
+<line x1="7" y1="988" x2="893" y2="988" stroke="#7B8794" stroke-width="1.1" stroke-dasharray="6 4"/>
+<rect x="98.566" y="72" width="159.868" height="49" fill="#FFFFFF"/>
+<text x="178.5" y="85" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">POST /api/runs: term,</text>
+<text x="178.5" y="101" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">solver, template, time limit,</text>
+<text x="178.5" y="117" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">seed</text>
+<rect x="300" y="147" width="88.368" height="19" fill="#FFFFFF"/>
+<text x="303" y="160" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#1F2933">check settings</text>
+<rect x="285.683" y="184" width="147.635" height="17" fill="#FFFFFF"/>
+<text x="359.5" y="197" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">save run, status Queued</text>
+<rect x="387.74" y="220" width="124.521" height="17" fill="#FFFFFF"/>
+<text x="450" y="233" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">run id into the queue</text>
+<rect x="100.347" y="256" width="156.306" height="33" fill="#FFFFFF"/>
+<text x="178.5" y="269" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">202 Accepted with the run</text>
+<text x="178.5" y="285" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">id</text>
+<rect x="561" y="308" width="140" height="26" rx="2" fill="#FFF3D6" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="631" y="325" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">one run at a time</text>
+<rect x="494.145" y="346" width="92.71" height="17" fill="#FFFFFF"/>
+<text x="540.5" y="359" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">status Running</text>
+<rect x="459.468" y="382" width="162.065" height="33" fill="#FFFFFF"/>
+<text x="540.5" y="395" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">term data, weights, starting</text>
+<text x="540.5" y="411" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">version with its locks</text>
+<rect x="650.946" y="434" width="141.109" height="33" fill="#FFFFFF"/>
+<text x="721.5" y="447" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">problem snapshot, time</text>
+<text x="721.5" y="463" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">limit, seed, hint</text>
+<rect x="644.082" y="516" width="154.837" height="33" fill="#FFFFFF"/>
+<text x="721.5" y="529" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">progress: best value, time</text>
+<text x="721.5" y="545" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">left</text>
+<rect x="468.503" y="568" width="143.995" height="17" fill="#FFFFFF"/>
+<text x="540.5" y="581" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">save progress every 2 s</text>
+<rect x="96.018" y="604" width="164.964" height="17" fill="#FFFFFF"/>
+<text x="178.5" y="617" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">GET /api/runs/{id} every 2 s</text>
+<rect x="118.417" y="640" width="120.166" height="17" fill="#FFFFFF"/>
+<text x="178.5" y="653" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">status and progress</text>
+<rect x="99.268" y="718" width="158.464" height="17" fill="#FFFFFF"/>
+<text x="178.5" y="731" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">POST /api/runs/{id}/cancel</text>
+<rect x="415.93" y="754" width="68.14" height="17" fill="#FFFFFF"/>
+<text x="450" y="767" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">stop signal</text>
+<rect x="663.575" y="790" width="115.85" height="33" fill="#FFFFFF"/>
+<text x="721.5" y="803" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">stop, keep the best</text>
+<text x="721.5" y="819" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">timetable so far</text>
+<rect x="641.189" y="854" width="160.622" height="17" fill="#FFFFFF"/>
+<text x="721.5" y="867" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">timetable and solver status</text>
+<rect x="468.867" y="920" width="143.267" height="49" fill="#FFFFFF"/>
+<text x="540.5" y="933" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">new version (Draft) with</text>
+<text x="540.5" y="949" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">locks, run Completed or</text>
+<text x="540.5" y="965" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">Cancelled</text>
+<rect x="459.832" y="1014" width="161.337" height="33" fill="#FFFFFF"/>
+<text x="540.5" y="1027" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">run Failed with a message,</text>
+<text x="540.5" y="1043" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">no version</text>
+<rect x="5.5" y="8" width="165" height="46" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="88" y="36" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">Browser</text>
+<rect x="186.5" y="8" width="165" height="46" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="269" y="36" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">API controller</text>
+<rect x="367.5" y="8" width="165" height="46" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="450" y="36" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">Database</text>
+<rect x="548.5" y="8" width="165" height="46" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="631" y="36" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">Run worker</text>
+<rect x="729.5" y="8" width="165" height="46" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="812" y="36" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">Solver library</text>
+<rect x="7" y="486" width="188.083" height="20" rx="0" fill="#F1F3F5" stroke="#7B8794" stroke-width="1"/>
+<text x="14" y="501" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#1F2933" font-weight="bold">loop  [until the solver stops]</text>
+<rect x="7" y="688" width="207.596" height="20" rx="0" fill="#F1F3F5" stroke="#7B8794" stroke-width="1"/>
+<text x="14" y="703" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#1F2933" font-weight="bold">opt  [the administrator cancels]</text>
+<rect x="7" y="890" width="180.868" height="20" rx="0" fill="#F1F3F5" stroke="#7B8794" stroke-width="1"/>
+<text x="14" y="905" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#1F2933" font-weight="bold">alt  [a timetable was found]</text>
+<rect x="7" y="988" width="204.723" height="20" rx="0" fill="#F1F3F5" stroke="#7B8794" stroke-width="1"/>
+<text x="14" y="1003" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#1F2933" font-weight="bold">else  [no timetable, or an error]</text>
+</svg>

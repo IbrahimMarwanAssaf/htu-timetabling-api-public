@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="812" viewBox="0 0 860 812" role="img">
+<title>A manual move with validation</title>
+<rect width="860" height="812" fill="#FFFFFF"/>
+<line x1="765" y1="50" x2="765" y2="808" stroke="#9AA5B1" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="541.667" y1="50" x2="541.667" y2="808" stroke="#9AA5B1" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="318.333" y1="50" x2="318.333" y2="808" stroke="#9AA5B1" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="95" y1="50" x2="95" y2="808" stroke="#9AA5B1" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="95,180 318.333,180" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="318.3,180.0 308.3,184.5 308.3,175.5" fill="#3E4C59"/>
+<polyline points="318.333,232 541.667,232" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="541.7,232.0 531.7,236.5 531.7,227.5" fill="#3E4C59"/>
+<polyline points="318.333,314 95,314" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="95.0,314.0 105.0,309.5 105.0,318.5" fill="#3E4C59"/>
+<polyline points="318.333,376 765,376" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="765.0,376.0 755.0,380.5 755.0,371.5" fill="#3E4C59"/>
+<polyline points="318.333,428 95,428" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="95.0,428.0 105.0,423.5 105.0,432.5" fill="#3E4C59"/>
+<polyline points="318.333,490 765,490" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="765.0,490.0 755.0,494.5 755.0,485.5" fill="#3E4C59"/>
+<polyline points="765,526 318.333,526" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="318.3,526.0 328.3,521.5 328.3,530.5" fill="#3E4C59"/>
+<polyline points="318.333,562 95,562" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="95.0,562.0 105.0,557.5 105.0,566.5" fill="#3E4C59"/>
+<polyline points="95,656 318.333,656" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="318.3,656.0 308.3,660.5 308.3,651.5" fill="#3E4C59"/>
+<polyline points="318.333,692 765,692" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="765.0,692.0 755.0,696.5 755.0,687.5" fill="#3E4C59"/>
+<polyline points="318.333,744 541.667,744" fill="none" stroke="#3E4C59" stroke-width="1.4"/>
+<polygon points="541.7,744.0 531.7,748.5 531.7,739.5" fill="#3E4C59"/>
+<polyline points="318.333,780 95,780" fill="none" stroke="#3E4C59" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polygon points="95.0,780.0 105.0,775.5 105.0,784.5" fill="#3E4C59"/>
+<rect x="7" y="246" width="846" height="330" rx="0" fill="none" stroke="#7B8794" stroke-width="1.1"/>
+<line x1="7" y1="328" x2="853" y2="328" stroke="#7B8794" stroke-width="1.1" stroke-dasharray="6 4"/>
+<line x1="7" y1="442" x2="853" y2="442" stroke="#7B8794" stroke-width="1.1" stroke-dasharray="6 4"/>
+<rect x="7" y="588" width="846" height="206" rx="0" fill="none" stroke="#7B8794" stroke-width="1.1"/>
+<rect x="25" y="72" width="140" height="42" rx="2" fill="#FFF3D6" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="95" y="89" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">edit form or drag and</text>
+<text x="95" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">drop</text>
+<rect x="107.2" y="126" width="198.933" height="49" fill="#FFFFFF"/>
+<text x="206.667" y="139" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">POST</text>
+<text x="206.667" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">.../assignments/{section}/validate:</text>
+<text x="206.667" y="171" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">new time, hall, instructor</text>
+<rect x="339.575" y="194" width="180.85" height="33" fill="#FFFFFF"/>
+<text x="430" y="207" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">read version, section and term</text>
+<text x="430" y="223" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">data</text>
+<rect x="116.222" y="276" width="180.889" height="33" fill="#FFFFFF"/>
+<text x="206.667" y="289" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">409: cannot be edited, make a</text>
+<text x="206.667" y="305" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">copy first</text>
+<rect x="434.459" y="354" width="214.416" height="17" fill="#FFFFFF"/>
+<text x="541.667" y="367" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">is the value in the section&#x27;s domain?</text>
+<rect x="109.014" y="390" width="195.306" height="33" fill="#FFFFFF"/>
+<text x="206.667" y="403" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">422 with the rule ID, e.g. HC-004</text>
+<text x="206.667" y="419" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">hall too small</text>
+<rect x="398.839" y="468" width="285.656" height="17" fill="#FFFFFF"/>
+<text x="541.667" y="481" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">evaluate the timetable before and after the move</text>
+<rect x="403.896" y="504" width="275.542" height="17" fill="#FFFFFF"/>
+<text x="541.667" y="517" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">new and solved clashes, change of the penalty</text>
+<rect x="133.941" y="540" width="145.451" height="17" fill="#FFFFFF"/>
+<text x="206.667" y="553" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">verdict; nothing is saved</text>
+<rect x="116.599" y="618" width="180.135" height="33" fill="#FFFFFF"/>
+<text x="206.667" y="631" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">PUT .../assignments/{section},</text>
+<text x="206.667" y="647" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">same data</text>
+<rect x="472.191" y="670" width="138.951" height="17" fill="#FFFFFF"/>
+<text x="541.667" y="683" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">the same checks again</text>
+<rect x="335.597" y="706" width="188.806" height="33" fill="#FFFFFF"/>
+<text x="430" y="719" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">save in one transaction, version</text>
+<text x="430" y="735" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">row locked</text>
+<rect x="117.685" y="758" width="177.964" height="17" fill="#FFFFFF"/>
+<text x="206.667" y="771" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#1F2933">saved assignment and verdict</text>
+<rect x="12.5" y="8" width="165" height="46" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="95" y="36" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">Browser</text>
+<rect x="235.833" y="8" width="165" height="46" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="318.333" y="36" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">API controller</text>
+<rect x="459.167" y="8" width="165" height="46" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="541.667" y="36" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">Database</text>
+<rect x="682.5" y="8" width="165" height="46" rx="4" fill="#E6EFFA" stroke="#3E4C59" stroke-width="1.2"/>
+<text x="765" y="36" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#1F2933" font-weight="bold">Domains and evaluator</text>
+<rect x="7" y="246" width="358.565" height="20" rx="0" fill="#F1F3F5" stroke="#7B8794" stroke-width="1"/>
+<text x="14" y="261" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#1F2933" font-weight="bold">alt  [the version is not a Draft, or it is the imported draft]</text>
+<rect x="7" y="328" width="300.117" height="20" rx="0" fill="#F1F3F5" stroke="#7B8794" stroke-width="1"/>
+<text x="14" y="343" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#1F2933" font-weight="bold">else  [a value is never allowed for this section]</text>
+<rect x="7" y="442" width="182.35" height="20" rx="0" fill="#F1F3F5" stroke="#7B8794" stroke-width="1"/>
+<text x="14" y="457" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#1F2933" font-weight="bold">else  [the value is possible]</text>
+<rect x="7" y="588" width="243.008" height="20" rx="0" fill="#F1F3F5" stroke="#7B8794" stroke-width="1"/>
+<text x="14" y="603" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#1F2933" font-weight="bold">opt  [the administrator presses Save]</text>
+</svg>
